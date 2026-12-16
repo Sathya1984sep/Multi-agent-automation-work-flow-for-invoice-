@@ -1,4 +1,4 @@
-# Multi-agent-automation-work-flow-for-invoice-
+# Multi-agent-automation-work-flow-for-invoice-processing
 
 Create a multi-agent automation workflow for processing both PO and Non-PO invoices:
 Agent 1 (Intake & Validation Agent): Extracts data from the invoice image and stores it in a Pandas DataFrame and CSV format. It checks for and identifies currency mismatches, country mismatches, insufficient PO balances, unusually high invoice amounts, country tax mismatches, and duplicate invoices (checking for the same invoice across both PO and Non-PO records). It also prioritizes processing based on the invoice date—for example, if an invoice is dated today, it is processed today as high priority. If the invoice is invalid or a duplicate, it flags it accordingly. If information or validation is missing, it routes the invoice to the Procurement Agent team (or the Tax Agent team for tax-specific issues).
